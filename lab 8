@@ -85,7 +85,7 @@ for i in words:
 6
 '''a=input() 
 for i in range(len(a)):   
-    if a[0:2]=="RJ" and a[2] in "1234567890" and a[3] in "1234567890" and a[4] in "QWERTYUIOPASDFGHJKLZXCVBNM" and a[6] in "QWERTYUIOPASDFGHJKLZXCVBNM" and a[6] in "1234567890" and a[7] in "1234567890" and a[8] in "1234567890" and a[9] in "1234567890" and len(a)==10:     
+    if a[0:2]=="RJ" and a[2] in "1234567890" and a[3] in "1234567890" and a[4] in "QWERTYUIOPASDFGHJKLZXCVBNM" and a[5] in "QWERTYUIOPASDFGHJKLZXCVBNM" and a[6] in "1234567890" and a[7] in "1234567890" and a[8] in "1234567890" and a[9] in "1234567890" and len(a)==10:     
         print("True")     
         break   
     else:     
